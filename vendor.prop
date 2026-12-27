@@ -40,7 +40,9 @@ ro.hardware.audio.primary=munch
 ro.vendor.display.paneltype=2
 vendor.display.defer_fps_frame_count=2
 ro.surface_flinger.set_idle_timer_ms=1500
-ro.surface_flinger.set_touch_timer_ms=200
+# Keep touch-boost active through scrolling flings and short animations. AOSP has no MIUI
+# framework touch hints, and the stock 200 ms expires before a typical fling finishes.
+ro.surface_flinger.set_touch_timer_ms=1000
 ro.surface_flinger.set_display_power_timer_ms=1000
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
 
