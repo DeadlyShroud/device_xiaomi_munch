@@ -46,6 +46,7 @@ PRODUCT_PACKAGES += \
     LineageDialerOverlayDevice \
     LineageSettingsOverlayDevice \
     LineageSystemUIOverlayDevice \
+    NfcOverlayMunch \
     SettingsOverlayDevice \
     SystemUIOverlayDevice
 
