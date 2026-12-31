@@ -28,7 +28,6 @@ ro.vendor.audio.soundtrigger.xiaomievent=1
 ro.vendor.audio.soundtrigger=sva
 ro.vendor.audio.spk.clean=true
 ro.vendor.audio.spk.stereo=true
-ro.vendor.audio.us.proximity=true
 vendor.audio.adm.buffering.ms=6
 vendor.audio.offload.buffer.size.kb=256
 vendor.audio_hal.period_multiplier=3
